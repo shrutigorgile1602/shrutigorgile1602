@@ -3,7 +3,7 @@
 
 📍 Pune, Maharashtra, India
 📧 [shrutigorgile@gmail.com](mailto:shrutigorgile@gmail.com)
-📞 +91 8208064502
+
 
 🔗 [LinkedIn](https://www.linkedin.com/in/gorgile-shruti-dnyanoba-403649236)
 🔗 [GitHub](https://github.com/shrutigorgile1602)
